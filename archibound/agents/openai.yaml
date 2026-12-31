@@ -1,0 +1,4 @@
+interface:
+  display_name: "ArchiBound skill"
+  short_description: "依据建筑轮廓、用途及层数生成并核验 IFC2X3 模型，支持 IFC4"
+  default_prompt: "用 $archibound 生成可编辑的建筑模型，默认采用 IFC2X3。请先核对图纸、建筑类型和层数这三项必需输入，只提示我补充缺少的项目。"

@@ -1,0 +1,19 @@
+{
+  "id": "Demo01",
+  "type": "办公",
+  "footprint": "example.geojson",
+  "metres_per_unit": 1,
+  "storeys": [
+    3,
+    5
+  ],
+  "height_m": 3.9,
+  "layouts": 2,
+  "schema": "IFC2X3",
+  "max_checks": 3,
+  "location": "上海",
+  "use_shanghai_details": true,
+  "thermal": true,
+  "climate": "夏热冬冷",
+  "program": "操作示例。保留中庭，首层设接待，二层及以上每层 4 间办公室和 1 间会议室。每间办公室可直达公共走道，优先临外墙。布局变化时保持功能数量和交通核心位置，其他用房自主配置。"
+}
